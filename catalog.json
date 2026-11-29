@@ -1,6 +1,107 @@
 {
-  "generatedAt": "2026-11-28T13:28:56.989243+00:00",
+  "generatedAt": "2026-11-29T13:41:49.342893+00:00",
   "items": [
+    {
+      "videoId": "Lmj7rL7-Xzk",
+      "title": "NBA's Nightly Recap | November 28, 2026",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=Lmj7rL7-Xzk",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-11-28"
+    },
+    {
+      "videoId": "PllsWHqNKwU",
+      "title": "MAGIC at WIZARDS | FULL GAME HIGHLIGHTS | November 28, 2026",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=PllsWHqNKwU",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Magic",
+        "Wizards"
+      ],
+      "gameDate": "2026-11-28"
+    },
+    {
+      "videoId": "u3Ga3WSnJeE",
+      "title": "NETS at HORNETS | FULL GAME HIGHLIGHTS | November 28, 2026",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=u3Ga3WSnJeE",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Nets",
+        "Hornets"
+      ],
+      "gameDate": "2026-11-28"
+    },
+    {
+      "videoId": "muGvqw-3fmY",
+      "title": "THUNDER at BUCKS | FULL GAME HIGHLIGHTS | November 28, 2026",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=muGvqw-3fmY",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Bucks",
+        "Thunder"
+      ],
+      "gameDate": "2026-11-28"
+    },
+    {
+      "videoId": "eURJSBqBp-0",
+      "title": "PACERS at BULLS | FULL GAME HIGHLIGHTS | November 28, 2026",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=eURJSBqBp-0",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Bulls",
+        "Pacers"
+      ],
+      "gameDate": "2026-11-28"
+    },
+    {
+      "videoId": "vNVDzx2JXSA",
+      "title": "76ERS at ROCKETS | FULL GAME HIGHLIGHTS | November 28, 2026",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=vNVDzx2JXSA",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Rockets",
+        "76ers"
+      ],
+      "gameDate": "2026-11-28"
+    },
+    {
+      "videoId": "MIK8gC-Yjwg",
+      "title": "EXTENDED: 76ERS at ROCKETS | FULL GAME HIGHLIGHTS | November 28, 2026",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=MIK8gC-Yjwg",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Rockets",
+        "76ers"
+      ],
+      "gameDate": "2026-11-28"
+    },
+    {
+      "videoId": "h_Iv4CgW4fo",
+      "title": "Philadelphia 76ers vs Houston Rockets - FULL GAME HIGHLIGHTS | November 28, 2026 NBA Season",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=h_Iv4CgW4fo",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Rockets",
+        "76ers"
+      ],
+      "gameDate": "2026-11-28"
+    },
     {
       "videoId": "WR7bu4PP1hs",
       "title": "NBA's Nightly Recap | November 27, 2026",
