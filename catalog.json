@@ -1,6 +1,223 @@
 {
-  "generatedAt": "2026-11-29T13:41:49.342893+00:00",
+  "generatedAt": "2026-11-30T16:00:39.924556+00:00",
   "items": [
+    {
+      "videoId": "jq4DmOx0yQw",
+      "title": "NBA's Nightly Recap | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=jq4DmOx0yQw",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "7zlyFX_dCow",
+      "title": "HEAT at CAVALIERS | FULL GAME HIGHLIGHTS | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=7zlyFX_dCow",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Cavaliers",
+        "Heat"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "jVzL9SO-Q7Q",
+      "title": "CELTICS at SPURS | FULL GAME HIGHLIGHTS | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=jVzL9SO-Q7Q",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Celtics",
+        "Spurs"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "jdUuaAwqGsU",
+      "title": "LAKERS at GRIZZLIES | FULL GAME HIGHLIGHTS | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=jdUuaAwqGsU",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Lakers",
+        "Grizzlies"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "kmcktbfXiCc",
+      "title": "SUNS at JAZZ | FULL GAME HIGHLIGHTS | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=kmcktbfXiCc",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Suns",
+        "Jazz"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "3gSk5QGYK-8",
+      "title": "HAWKS at KNICKS | FULL GAME HIGHLIGHTS | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=3gSk5QGYK-8",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Hawks",
+        "Knicks"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "XBuU8mBB8AQ",
+      "title": "NUGGETS at RAPTORS | FULL GAME HIGHLIGHTS | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=XBuU8mBB8AQ",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Nuggets",
+        "Raptors"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "R190_fOnVXM",
+      "title": "MAGIC at PISTONS | FULL GAME HIGHLIGHTS | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=R190_fOnVXM",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Pistons",
+        "Magic"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "S-B8T4_QNew",
+      "title": "Scottie Barnes Was IN HIS BAG with 41 PTS vs Nuggets | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=S-B8T4_QNew",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Nuggets"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "ehu6OJkKvLE",
+      "title": "PELICANS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=ehu6OJkKvLE",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Pelicans",
+        "Trail Blazers"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "DmLUdzB2l5c",
+      "title": "CLIPPERS at WARRIORS | FULL GAME HIGHLIGHTS | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=DmLUdzB2l5c",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Warriors",
+        "Clippers"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "Kwlsgm6qUMo",
+      "title": "TIMBERWOLVES at KINGS | FULL GAME HIGHLIGHTS | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=Kwlsgm6qUMo",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Timberwolves",
+        "Kings"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "xWR4FFnxr2U",
+      "title": "EXTENDED: CLIPPERS at WARRIORS | FULL GAME HIGHLIGHTS | November 29, 2026",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=xWR4FFnxr2U",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Warriors",
+        "Clippers"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "h9IDAQZfVZE",
+      "title": "LA Clippers vs Golden State Warriors - FULL GAME HIGHLIGHTS | November 29, 2026 NBA Season",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=h9IDAQZfVZE",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Warriors",
+        "Clippers"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "sN_nNQVssDo",
+      "title": "Boston Celtics vs San Antonio Spurs - FULL GAME HIGHLIGHTS | November 29, 2026 NBA Season",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=sN_nNQVssDo",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Celtics",
+        "Spurs"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "I8nT0R28PwY",
+      "title": "Los Angeles Lakers vs Memphis Grizzlies - FULL GAME HIGHLIGHTS | November 29, 2026 NBA Season",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=I8nT0R28PwY",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Lakers",
+        "Grizzlies"
+      ],
+      "gameDate": "2026-11-29"
+    },
+    {
+      "videoId": "VmxoZeT07kI",
+      "title": "Miami Heat vs Cleveland Cavaliers - FULL GAME HIGHLIGHTS | November 29, 2026 NBA Season",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=VmxoZeT07kI",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Cavaliers",
+        "Heat"
+      ],
+      "gameDate": "2026-11-29"
+    },
     {
       "videoId": "Lmj7rL7-Xzk",
       "title": "NBA's Nightly Recap | November 28, 2026",
