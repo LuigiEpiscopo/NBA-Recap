@@ -1,6 +1,146 @@
 {
-  "generatedAt": "2026-11-30T16:00:39.924556+00:00",
+  "generatedAt": "2026-12-01T22:59:57.774309+00:00",
   "items": [
+    {
+      "videoId": "HUg3uxNP3k8",
+      "title": "NBA's Nightly Recap | November 30, 2026",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=HUg3uxNP3k8",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-11-30"
+    },
+    {
+      "videoId": "80ZKyBS4hfM",
+      "title": "WIZARDS at HORNETS | FULL GAME HIGHLIGHTS | November 30, 2026",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=80ZKyBS4hfM",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Hornets",
+        "Wizards"
+      ],
+      "gameDate": "2026-11-30"
+    },
+    {
+      "videoId": "NjPJPb1U5j4",
+      "title": "NUGGETS at PISTONS | FULL GAME HIGHLIGHTS | November 30, 2026",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=NjPJPb1U5j4",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Nuggets",
+        "Pistons"
+      ],
+      "gameDate": "2026-11-30"
+    },
+    {
+      "videoId": "I2z9s3ptGtg",
+      "title": "THUNDER at NETS | FULL GAME HIGHLIGHTS | November 30, 2026",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=I2z9s3ptGtg",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Nets",
+        "Thunder"
+      ],
+      "gameDate": "2026-11-30"
+    },
+    {
+      "videoId": "eTZyU0ErSjI",
+      "title": "LAKERS at ROCKETS | FULL GAME HIGHLIGHTS | November 30, 2026",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=eTZyU0ErSjI",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Rockets",
+        "Lakers"
+      ],
+      "gameDate": "2026-11-30"
+    },
+    {
+      "videoId": "9ENvOG2qOng",
+      "title": "SPURS at BUCKS | FULL GAME HIGHLIGHTS | November 30, 2026",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=9ENvOG2qOng",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Bucks",
+        "Spurs"
+      ],
+      "gameDate": "2026-11-30"
+    },
+    {
+      "videoId": "esiHKlt13Fg",
+      "title": "CELTICS at MAVERICKS | FULL GAME HIGHLIGHTS | November 30, 2026",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=esiHKlt13Fg",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Celtics",
+        "Mavericks"
+      ],
+      "gameDate": "2026-11-30"
+    },
+    {
+      "videoId": "62pxrkvwH-I",
+      "title": "PELICANS at KINGS | FULL GAME HIGHLIGHTS | November 30, 2026",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=62pxrkvwH-I",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Pelicans",
+        "Kings"
+      ],
+      "gameDate": "2026-11-30"
+    },
+    {
+      "videoId": "dHMJzetV3bo",
+      "title": "Boston Celtics vs Dallas Mavericks - FULL GAME HIGHLIGHTS | November 30, 2026 NBA Season",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=dHMJzetV3bo",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Celtics",
+        "Mavericks"
+      ],
+      "gameDate": "2026-11-30"
+    },
+    {
+      "videoId": "Gt2XXfzSbGs",
+      "title": "San Antonio Spurs vs Milwaukee Bucks - FULL GAME HIGHLIGHTS | November 30, 2026 NBA Season",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=Gt2XXfzSbGs",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Bucks",
+        "Spurs"
+      ],
+      "gameDate": "2026-11-30"
+    },
+    {
+      "videoId": "45hxixPOKc8",
+      "title": "Los Angeles Lakers vs Houston Rockets - FULL GAME HIGHLIGHTS | November 30, 2026 NBA Season",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=45hxixPOKc8",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Rockets",
+        "Lakers"
+      ],
+      "gameDate": "2026-11-30"
+    },
     {
       "videoId": "jq4DmOx0yQw",
       "title": "NBA's Nightly Recap | November 29, 2026",
