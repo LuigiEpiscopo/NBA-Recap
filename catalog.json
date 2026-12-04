@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:29:39.773212+00:00",
+  "generatedAt": "2026-12-04T14:03:40.315487+00:00",
   "items": [
     {
       "videoId": "cRisdLtVM0k",
@@ -33,6 +33,42 @@
       "publishedAt": "2026-12-04T08:00:00+00:00",
       "videoUrl": "https://www.youtube.com/watch?v=P8gVKDNOc9s",
       "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Heat",
+        "Wizards"
+      ],
+      "gameDate": "2026-12-03"
+    },
+    {
+      "videoId": "9N5FLtbhOmw",
+      "title": "NBA's Nightly Recap | December 3, 2026",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=9N5FLtbhOmw",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-03"
+    },
+    {
+      "videoId": "KDT-_WL_TK8",
+      "title": "JAZZ at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 3, 2026",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=KDT-_WL_TK8",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Trail Blazers",
+        "Jazz"
+      ],
+      "gameDate": "2026-12-03"
+    },
+    {
+      "videoId": "9IcE1hjTQhA",
+      "title": "EXTENDED: WIZARDS at HEAT | FULL GAME HIGHLIGHTS | December 3, 2026",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=9IcE1hjTQhA",
+      "source": "NBA (YouTube ufficiale)",
       "contentType": "game_recap",
       "teams": [
         "Heat",
