@@ -1,6 +1,45 @@
 {
-  "generatedAt": "2026-12-03T04:10:59.977715+00:00",
+  "generatedAt": "2026-12-04T05:29:39.773212+00:00",
   "items": [
+    {
+      "videoId": "cRisdLtVM0k",
+      "title": "WIZARDS at HEAT | FULL GAME HIGHLIGHTS | December 3, 2026",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=cRisdLtVM0k",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Heat",
+        "Wizards"
+      ],
+      "gameDate": "2026-12-03"
+    },
+    {
+      "videoId": "buvwyeLqkQw",
+      "title": "CAVALIERS at BULLS | FULL GAME HIGHLIGHTS | December 3, 2026",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=buvwyeLqkQw",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Bulls",
+        "Cavaliers"
+      ],
+      "gameDate": "2026-12-03"
+    },
+    {
+      "videoId": "P8gVKDNOc9s",
+      "title": "Washington Wizards vs Miami Heat - FULL GAME HIGHLIGHTS | December 3, 2026 NBA Season",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=P8gVKDNOc9s",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Heat",
+        "Wizards"
+      ],
+      "gameDate": "2026-12-03"
+    },
     {
       "videoId": "-6JmRL72m9w",
       "title": "NUGGETS at 76ERS | FULL GAME HIGHLIGHTS | December 2, 2026",
@@ -128,6 +167,55 @@
       "teams": [
         "Nuggets",
         "76ers"
+      ],
+      "gameDate": "2026-12-02"
+    },
+    {
+      "videoId": "b2yjTfGD2Mo",
+      "title": "NBA's Nightly Recap | December 2, 2026",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=b2yjTfGD2Mo",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-02"
+    },
+    {
+      "videoId": "AySYQC5rUdE",
+      "title": "MAGIC at MAVERICKS | FULL GAME HIGHLIGHTS | December 2, 2026",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=AySYQC5rUdE",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Mavericks",
+        "Magic"
+      ],
+      "gameDate": "2026-12-02"
+    },
+    {
+      "videoId": "QbX3NjG2auE",
+      "title": "KINGS at SUNS | FULL GAME HIGHLIGHTS | December 2, 2026",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=QbX3NjG2auE",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Suns",
+        "Kings"
+      ],
+      "gameDate": "2026-12-02"
+    },
+    {
+      "videoId": "3C1q0M6AMNs",
+      "title": "TIMBERWOLVES at CLIPPERS | FULL GAME HIGHLIGHTS | December 2, 2026",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=3C1q0M6AMNs",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Clippers",
+        "Timberwolves"
       ],
       "gameDate": "2026-12-02"
     },
