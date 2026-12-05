@@ -1,6 +1,55 @@
 {
-  "generatedAt": "2026-12-04T14:03:40.315487+00:00",
+  "generatedAt": "2026-12-05T13:39:23.516263+00:00",
   "items": [
+    {
+      "videoId": "3D3W9K5H_YY",
+      "title": "NBA's Nightly Recap | December 4, 2026",
+      "publishedAt": "2026-12-05T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=3D3W9K5H_YY",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-04"
+    },
+    {
+      "videoId": "rfpn30Gjlas",
+      "title": "SPURS at MAVERICKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 4, 2026",
+      "publishedAt": "2026-12-05T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=rfpn30Gjlas",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Mavericks",
+        "Spurs"
+      ],
+      "gameDate": "2026-12-04"
+    },
+    {
+      "videoId": "ZETZA0JPqFg",
+      "title": "EXTENDED: 76ERS at HAWKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 4, 2026",
+      "publishedAt": "2026-12-05T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=ZETZA0JPqFg",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Hawks",
+        "76ers"
+      ],
+      "gameDate": "2026-12-04"
+    },
+    {
+      "videoId": "3yzuH9mJBuw",
+      "title": "EXTENDED: SPURS at MAVERICKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 4, 2026",
+      "publishedAt": "2026-12-05T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=3yzuH9mJBuw",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Mavericks",
+        "Spurs"
+      ],
+      "gameDate": "2026-12-04"
+    },
     {
       "videoId": "cRisdLtVM0k",
       "title": "WIZARDS at HEAT | FULL GAME HIGHLIGHTS | December 3, 2026",
