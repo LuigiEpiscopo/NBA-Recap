@@ -1,6 +1,68 @@
 {
-  "generatedAt": "2026-12-05T13:39:23.516263+00:00",
+  "generatedAt": "2026-12-06T13:51:58.907043+00:00",
   "items": [
+    {
+      "videoId": "2Zv2HvJZmVk",
+      "title": "NBA's Nightly Recap | December 5, 2026",
+      "publishedAt": "2026-12-06T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=2Zv2HvJZmVk",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-05"
+    },
+    {
+      "videoId": "0oJF7C4bUPQ",
+      "title": "CELTICS at PISTONS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 5, 2026",
+      "publishedAt": "2026-12-06T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=0oJF7C4bUPQ",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Celtics",
+        "Pistons"
+      ],
+      "gameDate": "2026-12-05"
+    },
+    {
+      "videoId": "Ygn13xWQnp0",
+      "title": "GRIZZLIES at TRAIL BLAZERS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 5, 2026",
+      "publishedAt": "2026-12-06T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=Ygn13xWQnp0",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Grizzlies",
+        "Trail Blazers"
+      ],
+      "gameDate": "2026-12-05"
+    },
+    {
+      "videoId": "ePjlCR7OQ5s",
+      "title": "Memphis Grizzlies vs Portland Trail Blazers - FULL QUARTERFINALS HIGHLIGHTS | Dec 5, 2026 NBA Cup",
+      "publishedAt": "2026-12-06T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=ePjlCR7OQ5s",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Grizzlies",
+        "Trail Blazers"
+      ],
+      "gameDate": "2026-12-05"
+    },
+    {
+      "videoId": "HqpuRly1oRY",
+      "title": "Boston Celtics vs Detroit Pistons - FULL QUARTERFINALS HIGHLIGHTS | December 5, 2026 NBA Cup",
+      "publishedAt": "2026-12-06T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=HqpuRly1oRY",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Celtics",
+        "Pistons"
+      ],
+      "gameDate": "2026-12-05"
+    },
     {
       "videoId": "3D3W9K5H_YY",
       "title": "NBA's Nightly Recap | December 4, 2026",
