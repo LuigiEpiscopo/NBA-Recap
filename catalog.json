@@ -1,6 +1,133 @@
 {
-  "generatedAt": "2026-12-06T13:51:58.907043+00:00",
+  "generatedAt": "2026-12-07T16:02:01.353140+00:00",
   "items": [
+    {
+      "videoId": "8kXesrclIKA",
+      "title": "NBA's Nightly Recap | December 6, 2026",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=8kXesrclIKA",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-06"
+    },
+    {
+      "videoId": "WME-bzzg6S4",
+      "title": "SUNS at ROCKETS | FULL GAME HIGHLIGHTS | December 6, 2026",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=WME-bzzg6S4",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Rockets",
+        "Suns"
+      ],
+      "gameDate": "2026-12-06"
+    },
+    {
+      "videoId": "wD-rWbh9NO8",
+      "title": "BUCKS at JAZZ | FULL GAME HIGHLIGHTS | December 6, 2026",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=wD-rWbh9NO8",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Bucks",
+        "Jazz"
+      ],
+      "gameDate": "2026-12-06"
+    },
+    {
+      "videoId": "Ap_XjK9DX3A",
+      "title": "MAGIC at CAVALIERS | FULL GAME HIGHLIGHTS | December 6, 2026",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=Ap_XjK9DX3A",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Cavaliers",
+        "Magic"
+      ],
+      "gameDate": "2026-12-06"
+    },
+    {
+      "videoId": "QstK_4blFbs",
+      "title": "WIZARDS at KNICKS | FULL GAME HIGHLIGHTS | December 6, 2026",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=QstK_4blFbs",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Knicks",
+        "Wizards"
+      ],
+      "gameDate": "2026-12-06"
+    },
+    {
+      "videoId": "tLZRkWccOa4",
+      "title": "CLIPPERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 6, 2026",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=tLZRkWccOa4",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Clippers",
+        "Timberwolves"
+      ],
+      "gameDate": "2026-12-06"
+    },
+    {
+      "videoId": "wSxeehGIQNQ",
+      "title": "LAKERS at THUNDER | FULL GAME HIGHLIGHTS | December 6, 2026",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=wSxeehGIQNQ",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Lakers",
+        "Thunder"
+      ],
+      "gameDate": "2026-12-06"
+    },
+    {
+      "videoId": "YFMe6D7IuKY",
+      "title": "EXTENDED: LAKERS at THUNDER | FULL GAME HIGHLIGHTS | December 6, 2026",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=YFMe6D7IuKY",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Lakers",
+        "Thunder"
+      ],
+      "gameDate": "2026-12-06"
+    },
+    {
+      "videoId": "1cYzpBJIACA",
+      "title": "KINGS at NUGGETS | FULL GAME HIGHLIGHTS | December 6, 2026",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=1cYzpBJIACA",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Nuggets",
+        "Kings"
+      ],
+      "gameDate": "2026-12-06"
+    },
+    {
+      "videoId": "qS81UIXtZFM",
+      "title": "Phoenix Suns vs Houston Rockets - FULL GAME HIGHLIGHTS | December 6, 2026 NBA Season",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=qS81UIXtZFM",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Rockets",
+        "Suns"
+      ],
+      "gameDate": "2026-12-06"
+    },
     {
       "videoId": "2Zv2HvJZmVk",
       "title": "NBA's Nightly Recap | December 5, 2026",
