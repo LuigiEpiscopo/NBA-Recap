@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-12-07T16:02:01.353140+00:00",
+  "generatedAt": "2026-12-08T15:49:40.786753+00:00",
   "items": [
+    {
+      "videoId": "NOLc_kjtspY",
+      "title": "NBA's Nightly Recap | December 7, 2026",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=NOLc_kjtspY",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-07"
+    },
+    {
+      "videoId": "oguARreBiiw",
+      "title": "HEAT at PACERS | FULL GAME HIGHLIGHTS | December 7, 2026",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=oguARreBiiw",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Pacers",
+        "Heat"
+      ],
+      "gameDate": "2026-12-07"
+    },
+    {
+      "videoId": "13sbiplG3Zo",
+      "title": "HORNETS at RAPTORS | FULL GAME HIGHLIGHTS | December 7, 2026",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=13sbiplG3Zo",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Hornets",
+        "Raptors"
+      ],
+      "gameDate": "2026-12-07"
+    },
+    {
+      "videoId": "sAGlSrFeAz4",
+      "title": "NETS at BULLS | FULL GAME HIGHLIGHTS | December 7, 2026",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=sAGlSrFeAz4",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Nets",
+        "Bulls"
+      ],
+      "gameDate": "2026-12-07"
+    },
+    {
+      "videoId": "oLHYtRWG6XM",
+      "title": "WARRIORS at PELICANS | FULL GAME HIGHLIGHTS | December 7, 2026",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=oLHYtRWG6XM",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Warriors",
+        "Pelicans"
+      ],
+      "gameDate": "2026-12-07"
+    },
+    {
+      "videoId": "wm30StKkfxs",
+      "title": "Golden State Warriors vs New Orleans Pelicans - FULL GAME HIGHLIGHTS | December 7, 2026 NBA Season",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=wm30StKkfxs",
+      "source": "Ximo Pierto",
+      "contentType": "game_recap",
+      "teams": [
+        "Warriors",
+        "Pelicans"
+      ],
+      "gameDate": "2026-12-07"
+    },
     {
       "videoId": "8kXesrclIKA",
       "title": "NBA's Nightly Recap | December 6, 2026",
