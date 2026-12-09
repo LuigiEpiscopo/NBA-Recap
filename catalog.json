@@ -1,6 +1,68 @@
 {
-  "generatedAt": "2026-12-08T15:49:40.786753+00:00",
+  "generatedAt": "2026-12-09T18:17:49.810066+00:00",
   "items": [
+    {
+      "videoId": "y1bfNXFB3EY",
+      "title": "NBA's Nightly Recap | December 8, 2026",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=y1bfNXFB3EY",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-08"
+    },
+    {
+      "videoId": "QxaZorP2dpg",
+      "title": "CELTICS at HAWKS | EMIRATES NBA CUP 🏆  | FULL GAME HIGHLIGHTS | December 8, 2026",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=QxaZorP2dpg",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Hawks",
+        "Celtics"
+      ],
+      "gameDate": "2026-12-08"
+    },
+    {
+      "videoId": "XFXKAYDZ2ZQ",
+      "title": "EXTENDED: CELTICS at HAWKS | EMIRATES NBA CUP 🏆  | FULL GAME HIGHLIGHTS | December 8, 2026",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=XFXKAYDZ2ZQ",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Hawks",
+        "Celtics"
+      ],
+      "gameDate": "2026-12-08"
+    },
+    {
+      "videoId": "HBWn3zu58jo",
+      "title": "SPURS at GRIZZLIES | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 8, 2026",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=HBWn3zu58jo",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Grizzlies",
+        "Spurs"
+      ],
+      "gameDate": "2026-12-08"
+    },
+    {
+      "videoId": "8H17RsAP5qU",
+      "title": "EXTENDED: SPURS at GRIZZLIES | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 8, 2026",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=8H17RsAP5qU",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Grizzlies",
+        "Spurs"
+      ],
+      "gameDate": "2026-12-08"
+    },
     {
       "videoId": "NOLc_kjtspY",
       "title": "NBA's Nightly Recap | December 7, 2026",
