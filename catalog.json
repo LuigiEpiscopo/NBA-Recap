@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-11T21:17:33.003240+00:00",
+  "generatedAt": "2026-12-12T19:59:05.543248+00:00",
   "items": [
+    {
+      "videoId": "OeoQIJn6bl8",
+      "title": "NBA's Nightly Recap | December 11, 2026",
+      "publishedAt": "2026-12-12T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=OeoQIJn6bl8",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-11"
+    },
+    {
+      "videoId": "Z_S-ZyedNdc",
+      "title": "SPURS vs CELTICS | EMIRATES NBA CUP CHAMPIONSHIP 🏆 | FULL GAME HIGHLIGHTS | December 11, 2026",
+      "publishedAt": "2026-12-12T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=Z_S-ZyedNdc",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Celtics",
+        "Spurs"
+      ],
+      "gameDate": "2026-12-11"
+    },
     {
       "videoId": "5es_dTGTP7Q",
       "title": "NBA's Nightly Recap | December 10, 2026",
