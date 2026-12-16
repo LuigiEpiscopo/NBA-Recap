@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-16T00:39:31.868060+00:00",
+  "generatedAt": "2026-12-16T15:34:56.034975+00:00",
   "items": [
+    {
+      "videoId": "c7hNG3kjfdQ",
+      "title": "NBA's Nightly Recap | December 15, 2026",
+      "publishedAt": "2026-12-16T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=c7hNG3kjfdQ",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-15"
+    },
+    {
+      "videoId": "vRX9vIsr50w",
+      "title": "SPURS at CAVALIERS | FULL GAME HIGHLIGHTS | December 15, 2026",
+      "publishedAt": "2026-12-16T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=vRX9vIsr50w",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Cavaliers",
+        "Spurs"
+      ],
+      "gameDate": "2026-12-15"
+    },
+    {
+      "videoId": "pUZyUhQgXNI",
+      "title": "NUGGETS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 15, 2026",
+      "publishedAt": "2026-12-16T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=pUZyUhQgXNI",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Nuggets",
+        "Trail Blazers"
+      ],
+      "gameDate": "2026-12-15"
+    },
     {
       "videoId": "bUuzLcmT5vg",
       "title": "NBA's Nightly Recap | December 14, 2026",
