@@ -1,6 +1,55 @@
 {
-  "generatedAt": "2026-12-17T11:12:00.384726+00:00",
+  "generatedAt": "2026-12-18T10:44:35.066401+00:00",
   "items": [
+    {
+      "videoId": "20E9hAYuiAs",
+      "title": "NBA's Nightly Recap | December 17, 2026",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=20E9hAYuiAs",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-17"
+    },
+    {
+      "videoId": "cIuKr3mjvdw",
+      "title": "MAVERICKS at 76ERS | FULL GAME HIGHLIGHTS | December 17, 2026",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=cIuKr3mjvdw",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Mavericks",
+        "76ers"
+      ],
+      "gameDate": "2026-12-17"
+    },
+    {
+      "videoId": "CoR4XSjEI_8",
+      "title": "TRAIL BLAZERS at PACERS | FULL GAME HIGHLIGHTS | December 17, 2026",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=CoR4XSjEI_8",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Pacers",
+        "Trail Blazers"
+      ],
+      "gameDate": "2026-12-17"
+    },
+    {
+      "videoId": "Afk2edhAvBk",
+      "title": "HAWKS at NUGGETS | FULL GAME HIGHLIGHTS | December 17, 2026",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=Afk2edhAvBk",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Hawks",
+        "Nuggets"
+      ],
+      "gameDate": "2026-12-17"
+    },
     {
       "videoId": "QQvwENuZU0E",
       "title": "NBA's Nightly Recap | December 16, 2026",
