@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-12-19T10:15:18.931093+00:00",
+  "generatedAt": "2026-12-20T10:20:55.229887+00:00",
   "items": [
+    {
+      "videoId": "Ro1PQNrx_AY",
+      "title": "NBA's Nightly Recap | December 19, 2026",
+      "publishedAt": "2026-12-20T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=Ro1PQNrx_AY",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-19"
+    },
+    {
+      "videoId": "MA2sCf1lPzA",
+      "title": "TRAIL BLAZERS at HORNETS | FULL GAME HIGHLIGHTS | December 19, 2026",
+      "publishedAt": "2026-12-20T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=MA2sCf1lPzA",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Hornets",
+        "Trail Blazers"
+      ],
+      "gameDate": "2026-12-19"
+    },
+    {
+      "videoId": "zHFiKpiyyaQ",
+      "title": "MAGIC at HAWKS | FULL GAME HIGHLIGHTS | December 19, 2026",
+      "publishedAt": "2026-12-20T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=zHFiKpiyyaQ",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Hawks",
+        "Magic"
+      ],
+      "gameDate": "2026-12-19"
+    },
+    {
+      "videoId": "om1nelgtTUU",
+      "title": "BULLS at MAVERICKS | FULL GAME HIGHLIGHTS | December 19, 2026",
+      "publishedAt": "2026-12-20T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=om1nelgtTUU",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Bulls",
+        "Mavericks"
+      ],
+      "gameDate": "2026-12-19"
+    },
+    {
+      "videoId": "8t2Hv-fwpyo",
+      "title": "LAKERS at NUGGETS | FULL GAME HIGHLIGHTS | December 19, 2026",
+      "publishedAt": "2026-12-20T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=8t2Hv-fwpyo",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Nuggets",
+        "Lakers"
+      ],
+      "gameDate": "2026-12-19"
+    },
+    {
+      "videoId": "YoCay5XycGY",
+      "title": "EXTENDED: BULLS at MAVERICKS | FULL GAME HIGHLIGHTS | December 19, 2026",
+      "publishedAt": "2026-12-20T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=YoCay5XycGY",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Bulls",
+        "Mavericks"
+      ],
+      "gameDate": "2026-12-19"
+    },
     {
       "videoId": "28lMiMcuZ1E",
       "title": "NBA's Nightly Recap | December 18, 2026",
