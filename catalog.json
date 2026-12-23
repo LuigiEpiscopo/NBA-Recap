@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-22T11:58:53.296620+00:00",
+  "generatedAt": "2026-12-23T11:45:43.377654+00:00",
   "items": [
+    {
+      "videoId": "sg4bd04NB1I",
+      "title": "NBA's Nightly Recap | December 22, 2026",
+      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=sg4bd04NB1I",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-22"
+    },
+    {
+      "videoId": "GSw2fMCh63I",
+      "title": "RAPTORS at WIZARDS | FULL GAME HIGHLIGHTS | December 22, 2026",
+      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=GSw2fMCh63I",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Raptors",
+        "Wizards"
+      ],
+      "gameDate": "2026-12-22"
+    },
     {
       "videoId": "YMrMu5NPk0c",
       "title": "NBA's Nightly Recap | December 21, 2026",
