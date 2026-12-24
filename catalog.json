@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-23T11:45:43.377654+00:00",
+  "generatedAt": "2026-12-24T11:51:38.961885+00:00",
   "items": [
+    {
+      "videoId": "kvCo_uhSAeo",
+      "title": "NBA's Nightly Recap | December 23, 2026",
+      "publishedAt": "2026-12-24T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=kvCo_uhSAeo",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-23"
+    },
     {
       "videoId": "sg4bd04NB1I",
       "title": "NBA's Nightly Recap | December 22, 2026",
@@ -21,6 +31,32 @@
       "teams": [
         "Raptors",
         "Wizards"
+      ],
+      "gameDate": "2026-12-22"
+    },
+    {
+      "videoId": "73exliMSYmA",
+      "title": "MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | December 22, 2026",
+      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=73exliMSYmA",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Mavericks",
+        "Warriors"
+      ],
+      "gameDate": "2026-12-22"
+    },
+    {
+      "videoId": "L7aSNJB5-ro",
+      "title": "PISTONS at THUNDER | FULL GAME HIGHLIGHTS | December 22, 2026",
+      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=L7aSNJB5-ro",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Pistons",
+        "Thunder"
       ],
       "gameDate": "2026-12-22"
     },
@@ -70,6 +106,123 @@
       "teams": [
         "Hornets",
         "76ers"
+      ],
+      "gameDate": "2026-12-21"
+    },
+    {
+      "videoId": "TWp6Wkz9DtE",
+      "title": "PACERS at LAKERS | FULL GAME HIGHLIGHTS | December 21, 2026",
+      "publishedAt": "2026-12-22T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=TWp6Wkz9DtE",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Pacers",
+        "Lakers"
+      ],
+      "gameDate": "2026-12-21"
+    },
+    {
+      "videoId": "4viL6BiV6U8",
+      "title": "SUNS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 21, 2026",
+      "publishedAt": "2026-12-22T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=4viL6BiV6U8",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Timberwolves",
+        "Suns"
+      ],
+      "gameDate": "2026-12-21"
+    },
+    {
+      "videoId": "03rIT3C4NYs",
+      "title": "BULLS at HEAT | FULL GAME HIGHLIGHTS | December 21, 2026",
+      "publishedAt": "2026-12-22T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=03rIT3C4NYs",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Bulls",
+        "Heat"
+      ],
+      "gameDate": "2026-12-21"
+    },
+    {
+      "videoId": "SnJzZXpCSDE",
+      "title": "BUCKS at SPURS | FULL GAME HIGHLIGHTS | December 21, 2026",
+      "publishedAt": "2026-12-22T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=SnJzZXpCSDE",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Bucks",
+        "Spurs"
+      ],
+      "gameDate": "2026-12-21"
+    },
+    {
+      "videoId": "fAbyf-pmx6U",
+      "title": "NUGGETS at CLIPPERS | FULL GAME HIGHLIGHTS | December 21, 2026",
+      "publishedAt": "2026-12-22T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=fAbyf-pmx6U",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Nuggets",
+        "Clippers"
+      ],
+      "gameDate": "2026-12-21"
+    },
+    {
+      "videoId": "p6weU2YmjWk",
+      "title": "TRAIL BLAZERS at NETS | FULL GAME HIGHLIGHTS | December 21, 2026",
+      "publishedAt": "2026-12-22T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=p6weU2YmjWk",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Nets",
+        "Trail Blazers"
+      ],
+      "gameDate": "2026-12-21"
+    },
+    {
+      "videoId": "EMZZFmwnOYk",
+      "title": "GRIZZLIES at PELICANS | FULL GAME HIGHLIGHTS | December 21, 2026",
+      "publishedAt": "2026-12-22T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=EMZZFmwnOYk",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Grizzlies",
+        "Pelicans"
+      ],
+      "gameDate": "2026-12-21"
+    },
+    {
+      "videoId": "s0Y8qn3FwAI",
+      "title": "KINGS at MAGIC | FULL GAME HIGHLIGHTS | December 21, 2026",
+      "publishedAt": "2026-12-22T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=s0Y8qn3FwAI",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Magic",
+        "Kings"
+      ],
+      "gameDate": "2026-12-21"
+    },
+    {
+      "videoId": "8dTDdhEcSnM",
+      "title": "EXTENDED: SUNS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 21, 2026",
+      "publishedAt": "2026-12-22T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=8dTDdhEcSnM",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "game_recap",
+      "teams": [
+        "Timberwolves",
+        "Suns"
       ],
       "gameDate": "2026-12-21"
     },
