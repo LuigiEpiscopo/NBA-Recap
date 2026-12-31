@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-30T12:09:49.420415+00:00",
+  "generatedAt": "2026-12-31T12:39:11.996855+00:00",
   "items": [
+    {
+      "videoId": "vaqYq6vmN9k",
+      "title": "NBA's Nightly Recap | December 30, 2026",
+      "publishedAt": "2026-12-31T08:00:00+00:00",
+      "videoUrl": "https://www.youtube.com/watch?v=vaqYq6vmN9k",
+      "source": "NBA (YouTube ufficiale)",
+      "contentType": "nightly_recap",
+      "teams": [],
+      "gameDate": "2026-12-30"
+    },
     {
       "videoId": "3i0dgNqLFV4",
       "title": "NBA's Nightly Recap | December 29, 2026",
